@@ -33,15 +33,19 @@
   ],
   "cSpell.words": [
     "advapi",
+    "createwindow",
     "demoname",
     "dllname",
     "koffi",
     "Koffi",
     "libwin",
+    "Momo",
+    "mucho",
     "ntstatus",
     "psapi",
-    "mucho",
-    "secur"
+    "secur",
+    "shakeability",
+    "shrirajh"
   ],
   "debug.javascript.terminalOptions": {
     "skipFiles": [

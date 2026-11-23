@@ -19,7 +19,7 @@
     "win32"
   ],
   "engines": {
-    "node": ">= 20.6.0"
+    "node": ">= 22"
   },
   "type": "module",
   "main": "./lib/win32/index.js",
@@ -79,19 +79,22 @@
     "test": "echo \"No test yet\""
   },
   "dependencies": {
-    "koffi": "^3.0.2"
+    "koffi": "^3.3.8"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-typescript": "^12.1.4",
-    "@types/node": "^22.17.0",
-    "magic-string": "^0.30.17",
+    "@types/node": "^22.20.5",
+    "magic-string": "^1.4.5",
     "regex": "^6.0.1",
     "rimraf": "^6.0.1",
-    "rollup": "^4.59.1",
+    "rollup": "^4.68.8",
     "rollup-plugin-code-raker": "^2.1.0",
     "rollup-plugin-node-externals": "^9.0.1",
     "typescript": "^6.0.3"
+  },
+  "allowScripts": {
+    "koffi@3.3.8": true
   }
 }
