@@ -1,11 +1,36 @@
 {
-  "extends": "./tsconfig.base.json",
   "include": [
     "source",
     "rollup.demos.js"
   ],
   "compilerOptions": {
+
+    // Environment
+    "module": "node20",
+    "target": "ES2024",
+    "lib": [ "ES2024" ],
+    "types": [ "node" ],
+
+    // Input/Output
+    "resolveJsonModule": true,
     "checkJs": true,
-    "noEmit": true
+    "stripInternal": true,
+    "noEmit": true,
+
+    // Type checking
+    "strict": true,
+    "skipLibCheck": false,
+    "skipDefaultLibCheck": true,
+    // "exactOptionalPropertyTypes": true,
+    // "noUncheckedIndexedAccess": true,
+    // "noPropertyAccessFromIndexSignature": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": false,
+    "noUncheckedSideEffectImports": true,
+    "forceConsistentCasingInFileNames": true,
+    // "isolatedModules": true
   }
 }

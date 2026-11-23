@@ -1,5 +1,5 @@
 {
-  "extends": "./tsconfig.base.json",
+  "extends": "./tsconfig.json",
   "include": [ "./source" ],
   "exclude": [ "**/zz*" ],
   "compilerOptions": {

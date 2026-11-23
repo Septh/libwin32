@@ -92,7 +92,7 @@
     "rollup": "^4.68.8",
     "rollup-plugin-code-raker": "^2.1.0",
     "rollup-plugin-node-externals": "^9.0.1",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "allowScripts": {
     "koffi@3.3.8": true
