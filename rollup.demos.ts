@@ -8,26 +8,15 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { defineConfig } from 'rollup'
 import nodeExternals from 'rollup-plugin-node-externals'
-import nodeResolve_ from '@rollup/plugin-node-resolve'
-import commonJS_ from '@rollup/plugin-commonjs'
+import { nodeResolve } from '@rollup/plugin-node-resolve'
 import codeRaker from 'rollup-plugin-code-raker'
 import libwin32 from 'libwin32/rollup'
 
-/**
- * Workaround for the wrong typings in all rollup plugins
- * (see https://github.com/rollup/plugins/issues/1541#issuecomment-1837153165)
- * @template T
- * @param {{ default: T }} plugin
- */
-const fixRollupTypings = (plugin) => /** @type {T} */ (plugin)
-const nodeResolve = fixRollupTypings(nodeResolve_)
-const commonJS = fixRollupTypings(commonJS_)
+// Workaround for wrong typings in rollup plugins.
+const { default: commonJS } = await import('@rollup/plugin-commonjs') as any as typeof import('@rollup/plugin-commonjs')
 
-/**
- * Builds a RollupOptions object for a single demo source file.
- * @param {string} demo
- */
-function makeSingleConfig(demo) {
+// Builds a RollupOptions object for a single demo source file.
+function makeSingleConfig(demo: string) {
     const { name } = path.parse(demo)
     return defineConfig({
         input: `lib/demos/${name}.js`,

@@ -1,7 +1,7 @@
 {
   "include": [
     "source",
-    "rollup.demos.js"
+    "rollup.demos.ts"
   ],
   "compilerOptions": {
 

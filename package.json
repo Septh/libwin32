@@ -74,7 +74,7 @@
   ],
   "scripts": {
     "build": "rimraf lib && tsc -p tsconfig.build.json",
-    "build:demos": "rimraf demos && rollup -c rollup.demos.js",
+    "build:demos": "rimraf demos && rollup -c rollup.demos.ts",
     "clean": "rimraf lib demos",
     "test": "echo \"No test yet\""
   },
