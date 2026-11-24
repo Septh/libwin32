@@ -9,7 +9,7 @@ import { LocalFree, SetLastError } from '../../kernel32/functions.js'
 import type { SID, SID_IDENTIFIER_AUTHORITY } from '../sid/types.js'
 import type { SID_NAME_USE } from '../sid/consts.js'
 import { cPSID, cSID, cSID_IDENTIFIER_AUTHORITY } from '../sid/ctypes.js'
-import { advapi32 } from '../_dll.js'
+import { advapi32 } from '../dll.js'
 
 const cLocalAllocatedString = koffi.disposable(cWSTR, LocalFree)
 

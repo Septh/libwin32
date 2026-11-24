@@ -7,7 +7,7 @@ import {
 import { NTSTATUS_ } from '../../chore/consts.js'
 import type { SID } from '../sid/types.js'
 import { cSID } from '../sid/ctypes.js'
-import { advapi32 } from '../_dll.js'
+import { advapi32 } from '../dll.js'
 import {
     LSA_HANDLE, LSA_OBJECT_ATTRIBUTES, LSA_UNICODE_STRING,
     type LSA_REFERENCED_DOMAIN_LIST, type LSA_TRANSLATED_SID2,

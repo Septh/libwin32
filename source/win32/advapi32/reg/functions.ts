@@ -9,7 +9,7 @@ import type { FILETIME } from '../../kernel32/types.js'
 import { cFILETIME } from '../../kernel32/ctypes.js'
 import type { SECURITY_ATTRIBUTES } from '../security/types.js'
 import { cSECURITY_ATTRIBUTES } from '../security/ctypes.js'
-import { advapi32 } from '../_dll.js'
+import { advapi32 } from '../dll.js'
 import type { HKEY } from './types.js'
 import {
     REG_,

@@ -10,7 +10,7 @@ import { cACL, cCLAIM_SECURITY_ATTRIBUTE_V1, cCLAIM_SECURITY_ATTRIBUTES_INFORMAT
 import type { SID, SID_AND_ATTRIBUTES_HASH } from '../sid/types.js'
 import { cPSID, cSID, cSID_AND_ATTRIBUTES_HASH } from '../sid/ctypes.js'
 import { SetLastError } from '../../kernel32/functions.js'
-import { advapi32 } from '../_dll.js'
+import { advapi32 } from '../dll.js'
 import type {
     HTOKEN, TOKEN_ACCESS_INFORMATION, TOKEN_APPCONTAINER_INFORMATION,
     TOKEN_DEFAULT_DACL, TOKEN_ELEVATION,

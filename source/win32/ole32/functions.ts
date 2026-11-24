@@ -1,8 +1,8 @@
 import koffi from 'koffi'
-import { cDWORD, cP_VOID } from '../internals.js'
-import type { HRESULT } from '../chore/types.js'
 import { cHRESULT } from '../chore/ctypes.js'
-import type { COINIT_ } from '../consts.js'
+import type { HRESULT } from '../chore/types.js'
+import type { COINIT_ } from '../ole32/consts.js'
+import { cDWORD, cP_VOID } from '../internals.js'
 
 const olel32 = koffi.load('ole32.dll')
 

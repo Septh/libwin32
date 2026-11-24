@@ -3,7 +3,7 @@ import {
     StringOutputBuffer, Internals,
     cBOOL, cP_VOID, cP_DWORD,
 } from '../internals.js'
-import { advapi32 } from './_dll.js'
+import { advapi32 } from './dll.js'
 
 export * from './lsa/functions.js'
 export * from './reg/functions.js'

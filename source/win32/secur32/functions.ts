@@ -3,7 +3,7 @@ import {
     StringOutputBuffer, Internals,
     cBOOL, cINT, cP_DWORD, cWSTR
 } from '../internals.js'
-import type { EXTENDED_NAME_FORMAT } from '../consts.js'
+import type { EXTENDED_NAME_FORMAT } from '../advapi32/consts.js'
 
 const secur32 = koffi.load('secur32.dll')
 

@@ -22,12 +22,16 @@
     "node": ">= 22"
   },
   "type": "module",
-  "main": "./lib/win32/index.js",
-  "types": "./lib/win32/index.d.ts",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
   "exports": {
     ".": {
-      "types": "./lib/win32/index.d.ts",
-      "default": "./lib/win32/index.js"
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./consts": {
+      "types": "./lib/consts.d.ts",
+      "default": "./lib/consts.js"
     },
     "./advapi32": {
       "types": "./lib/win32/advapi32.d.ts",
@@ -57,20 +61,16 @@
       "types": "./lib/win32/user32.d.ts",
       "default": "./lib/win32/user32.js"
     },
-    "./consts": {
-      "types": "./lib/win32/consts.d.ts",
-      "default": "./lib/win32/consts.js"
-    },
     "./rollup": {
       "types": "./lib/rollup/index.d.ts",
       "default": "./lib/rollup/index.js"
     }
   },
   "files": [
-    "lib/win32",
-    "lib/rollup",
-    "!*.map",
-    "!*.tsbuildinfo"
+    "lib",
+    "!lib/demos",
+    "!**/*.map",
+    "!**/*.tsbuildinfo"
   ],
   "scripts": {
     "build": "rimraf lib && tsc -p tsconfig.build.json",

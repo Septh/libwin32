@@ -1,9 +1,9 @@
 import { Union } from 'koffi'
-import { SIZEOF_NOTIFYICONDATA, SIZEOF_SHELLEXECUTEINFO, type NIF_, type SE_ERR_, type SEE_MASK_ } from './consts.js'
-import type { HICON, HMONITOR, HWND } from '../user32/types.js'
-import type { GUID } from '../chore/types.js'
 import type { HANDLE } from '../internals.js'
-import type { SW_ } from '../consts.js'
+import { SIZEOF_NOTIFYICONDATA, SIZEOF_SHELLEXECUTEINFO, type NIF_, type SE_ERR_, type SEE_MASK_ } from './consts.js'
+import type { GUID } from '../chore/types.js'
+import type { HICON, HMONITOR, HWND } from '../user32/types.js'
+import type { SW_ } from '../user32/consts.js'
 import type { HKEY } from '../advapi32/reg/types.js'
 
 /**
