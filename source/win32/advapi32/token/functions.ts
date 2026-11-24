@@ -4,12 +4,12 @@ import {
     cBOOL, cDWORD, cHANDLE, cINT, cP_DWORD, cP_VOID,
     type HANDLE, type OUT, type Pointer
 } from '../../internals.js'
+import { SetLastError } from '../../kernel32/functions.js'
 import type { CLAIM_SECURITY_ATTRIBUTES_INFORMATION } from '../security/types.js'
 import type { SECURITY_IMPERSONATION_LEVEL } from '../security/consts.js'
 import { cACL, cCLAIM_SECURITY_ATTRIBUTE_V1, cCLAIM_SECURITY_ATTRIBUTES_INFORMATION } from '../security/ctypes.js'
 import type { SID, SID_AND_ATTRIBUTES_HASH } from '../sid/types.js'
 import { cPSID, cSID, cSID_AND_ATTRIBUTES_HASH } from '../sid/ctypes.js'
-import { SetLastError } from '../../kernel32/functions.js'
 import { advapi32 } from '../dll.js'
 import type {
     HTOKEN, TOKEN_ACCESS_INFORMATION, TOKEN_APPCONTAINER_INFORMATION,

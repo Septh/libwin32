@@ -6,9 +6,9 @@ import {
 } from '../../internals.js'
 import { ERROR_ } from '../../chore/consts.js'
 import { LocalFree, SetLastError } from '../../kernel32/functions.js'
-import type { SID, SID_IDENTIFIER_AUTHORITY } from '../sid/types.js'
-import type { SID_NAME_USE } from '../sid/consts.js'
-import { cPSID, cSID, cSID_IDENTIFIER_AUTHORITY } from '../sid/ctypes.js'
+import type { SID, SID_IDENTIFIER_AUTHORITY } from './types.js'
+import type { SID_NAME_USE } from './consts.js'
+import { cPSID, cSID, cSID_IDENTIFIER_AUTHORITY } from './ctypes.js'
 import { advapi32 } from '../dll.js'
 
 const cLocalAllocatedString = koffi.disposable(cWSTR, LocalFree)
